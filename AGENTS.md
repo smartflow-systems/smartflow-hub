@@ -487,7 +487,7 @@ io.on('connection', (socket) => {
 
 **SmartFlow Ecosystem:**
 - GitHub: https://github.com/smartflow-systems
-- Primary Developer: boweazy (Garet)
+- Primary Developer: boweazy (Gareth)
 
 **Claude AI:**
 - Documentation: https://docs.anthropic.com/
